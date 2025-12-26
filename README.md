@@ -1,16 +1,44 @@
-# React + Vite
+# React Router App Shell 🚀
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern React application built with React Router, following an app shell architecture where a persistent layout wraps dynamically rendered pages to deliver a smooth single-page application (SPA) experience.
 
-Currently, two official plugins are available:
+🔍 Overview
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+• Implements client-side routing using React Router
+• Uses a shared layout (app shell) for consistent navigation
+• Dynamically updates page content without full reloads
+• Designed following real-world SPA architecture
 
-## React Compiler
+✨ Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+🧱 Persistent layout with reusable Navbar and Footer
+🔀 Multiple routes: Home, About, Contact, GitHub
+⚡ Seamless navigation without page refresh
+🧩 Clean, component-based architecture
 
-## Expanding the ESLint configuration
+📱 Responsive and professional UI
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+🛠️ Tech Stack
+⚛️ React
+🧭 React Router
+💻 JavaScript (ES6+)
+🎨 CSS(tailwind)
+⚡ Vite
+
+▶️ Getting Started
+git clone https://github.com/your-username/react-router-app-shell.git
+cd react-router-app-shell
+npm install
+npm run dev
+
+
+📍 Runs locally at: http://localhost:5173
+
+👤 Author
+
+Shahil Gupta
+Web Developer | B.Tech + M.Tech(IT), DAVV Indore
+
+📄 License
+
+📖 Open-source project for learning and personal use
